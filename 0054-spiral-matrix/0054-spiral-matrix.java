@@ -11,19 +11,19 @@ class Solution {
 
         while (row1 <= row2 && col1 <= col2) {
 
-            // Left to right
+            
             for (int j = col1; j <= col2; j++) {
                 list.add(matrix[row1][j]);
             }
             row1++;
 
-            // Top to bottom
+            
             for (int i = row1; i <= row2; i++) {
                 list.add(matrix[i][col2]);
             }
             col2--;
 
-            // Right to left
+            
             if (row1 <= row2) {
                 for (int j = col2; j >= col1; j--) {
                     list.add(matrix[row2][j]);
@@ -31,7 +31,7 @@ class Solution {
                 row2--;
             }
 
-            // Bottom to top
+            
             if (col1 <= col2) {
                 for (int i = row2; i >= row1; i--) {
                     list.add(matrix[i][col1]);
